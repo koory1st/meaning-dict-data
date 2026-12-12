@@ -1,7 +1,23 @@
 {
   "version": "v0",
-  "built_at": null,
-  "sources": [],
+  "built_at": "2026-12-12T00:00:00Z",
   "schema_version": 1,
-  "stats": { "nodes": 0, "edges": 0, "ngram_rows": 0 }
+  "sources": [],
+  "stats": {
+    "nodes": 0,
+    "edges": 0,
+    "ngram_rows": 0,
+    "word_forms": 0
+  },
+  "deltas_applied": [],
+  "performance_baseline": {
+    "recorded_at": "2026-12-12",
+    "note": "gen-data synthetic benchmark; see code repo docs/12-deployment.md §4 for full table and reproduction commands",
+    "import_1m_entries_seconds": 21.7,
+    "db_size_1m_bytes": 180000000,
+    "exact_query_p50_us": 28.6,
+    "substring_query_p50_ms_100k": 4.5,
+    "reverse_zh_query_p50_us": 30.7,
+    "candidates_p50_ms_1m": 15.3
+  }
 }
