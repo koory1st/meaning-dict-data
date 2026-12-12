@@ -1,12 +1,20 @@
 {
-  "version": "v0",
-  "built_at": "2026-12-12T00:00:00Z",
+  "version": "v1",
+  "built_at": "2026-12-12T15:47:00+08:00",
   "schema_version": 1,
-  "sources": [],
+  "sources": [
+    {
+      "name": "ecdict",
+      "version": "1.0.28 (master ecdict.csv)",
+      "license": "CC BY-NC-SA 4.0",
+      "nodes": 1600219,
+      "edges": 1068013
+    }
+  ],
   "stats": {
-    "nodes": 0,
-    "edges": 0,
-    "ngram_rows": 0,
+    "nodes": 1600219,
+    "edges": 1068013,
+    "ngram_rows": 12871386,
     "word_forms": 0
   },
   "deltas_applied": [],

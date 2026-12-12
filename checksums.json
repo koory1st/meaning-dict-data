@@ -1,1 +1,10 @@
-{}
+{
+ "manifest.json": "d2eb707d719c9bdf4e1f1f46b60bedfecc401ca675f8a4093821373519e2791d",
+ "README.md": "c749cabff80eb213ab75c8684581f7533aa0288bd8ad4f1728fb0091f8d65758",
+ "seeds/ecdict-1.0.22/README.md": "6b49e80ca8919a6f18402440bbc10fe0ccaf2f739debdb50e1356dd42c075001",
+ "seeds/ecdict-1.0.28/stardict.csv.zst": "90e0cc57dd70338c6ae20cd0bf498aa45f4452b7a1d0554c585ce86bc0e4dcdc",
+ "seeds/ecdict-1.0.28/LICENSE.txt": "0fc9e9c0eb5bbd9cb258d5ac062b452cb0a155bae5d89be339430841b1b5aa25",
+ "parts/snapshot-ac": "2c564469ab02335c65871f164c2ca375e0c0a05e828958b6ee9026663a66e8b9",
+ "parts/snapshot-ab": "82aeb198231f72a74947da3ce5753741c8b1d8347fcf88c8384662a48bbb4e55",
+ "parts/snapshot-aa": "49a5ae3d9f95ea7797d0f5a8fa02d2356fafc400f0cfc2d9cbe1587641b59c06"
+}
